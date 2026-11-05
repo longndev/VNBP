@@ -1,34 +1,21 @@
 // ==UserScript==
-// @name         Link4M Bypass (VNBP)
-// @namespace    https://link4m.net/
-// @version      4.4.1
-// @description  bypass link4m cho các con dân cụt tay của vnbp
-// @match        https://link4m.net/*
-// @match        https://link4m.com/*
-// @match        https://*.link4m.net/*
-// @match        https://*.link4m.com/*
-// @match        https://link4m.org/*
-// @run-at       document-start
-// @icon         https://raw.githubusercontent.com/longndev/VNBP/refs/heads/main/Link4M/assets/link4m.png
-// @connect      *
-// @author       VNBP (@inoolonely)
-// @updateURL    https://github.com/longndev/VNBP/raw/refs/heads/main/Link4M/link4m.user.js
-// @downloadURL  https://github.com/longndev/VNBP/raw/refs/heads/main/Link4M/link4m.user.js
-// @require      https://raw.githubusercontent.com/longndev/VNBP/refs/heads/main/Link4M/link4m.js
-// @connect      img.link4m.net
-// @connect      api.ocr.space
-// @connect      website-analytics.net
-// @connect      s1.meeapi.com
-// @connect      s1.what-on.com
-// @connect      s2.dvseo.net
-// @connect      fonts.googleapis.com
-// @connect      translate.goog
-// @connect      *
+// @name         Link4m (n1ulls)
+// @version      0.1
+// @match        ://link4m.com/
+// @match        ://.link4m.com/*
+// @match        ://link4m.net/
+// @match        ://.link4m.net/*
+// @match        ://link4m.org/
+// @match        ://.link4m.org/*
+// @require      https://raw.githubusercontent.com/conphuskibidi-cloud/icebui/main/cakj.js
 // @grant        GM_xmlhttpRequest
-// @grant        GM_setValue
+// @grant        GM.xmlHttpRequest
 // @grant        GM_getValue
-// @grant        GM_deleteValue
-// @grant        unsafeWindow
+// @grant        GM_setValue
+// @grant        GM_setClipboard
+// @connect      *
+// @run-at       document-idle
+// @noframes
 // ==/UserScript==
 // VN: + Xin vui lòng đừng cố gắng skid hoặc deobfuscate code này để remake tool mà không có sự cho phép của VNBypass (https://discord.com/invite/bypass-link-rut-gonmeo-bypassmeobypass-com-1385559183163789445)
 //     + Xin bạn vui lòng không trở thành một thằng skidder tật não
